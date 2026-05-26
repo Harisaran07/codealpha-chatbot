@@ -1,0 +1,106 @@
+{
+  "topic": "TechGadget Product Support",
+  "greeting": "👋 Hello! I'm your TechGadget FAQ Assistant. I can help you with orders, shipping, returns, payments, account issues, and product troubleshooting. Ask me anything!",
+  "faqs": [
+    {
+      "question": "How do I reset my password?",
+      "answer": "To reset your password, go to the login page and click 'Forgot Password'. Enter the email associated with your account, and you'll receive a reset link within 5 minutes. Check your spam folder if you don't see it.",
+      "related": ["How do I update my email address?", "Can I change my username?"]
+    },
+    {
+      "question": "What is your return policy?",
+      "answer": "We offer a 30-day hassle-free return policy. Items must be in their original packaging and unused condition. Simply go to 'My Orders', click 'Return', and print the prepaid shipping label.",
+      "related": ["How long does a refund take?", "Can I exchange an item instead of returning it?"]
+    },
+    {
+      "question": "How can I contact customer support?",
+      "answer": "You can reach us through live chat on our website (24/7), email at support@techgadget.com, or call 1-800-TECH-HELP (Mon–Fri 9AM–6PM EST). Average response time is under 2 hours.",
+      "related": ["What are your support hours?", "Do you offer phone support?"]
+    },
+    {
+      "question": "Do you ship internationally?",
+      "answer": "Yes! We ship to over 120 countries worldwide. International shipping costs are calculated at checkout based on weight and destination. Standard international delivery takes 7–14 business days.",
+      "related": ["How much does shipping cost?", "Can I track my international order?"]
+    },
+    {
+      "question": "What payment methods are accepted?",
+      "answer": "We accept Visa, MasterCard, American Express, Discover, PayPal, Apple Pay, Google Pay, and buy-now-pay-later options through Klarna and Afterpay.",
+      "related": ["Is it safe to use my credit card?", "Do you support cryptocurrency payments?"]
+    },
+    {
+      "question": "How do I track my order?",
+      "answer": "Once your order ships, you'll receive a tracking email with a link. You can also log into your account, go to 'My Orders', and click 'Track' next to your order. Real-time updates are available for all carriers.",
+      "related": ["My tracking number isn't working, what should I do?", "How long does standard shipping take?"]
+    },
+    {
+      "question": "How long does shipping take?",
+      "answer": "Standard shipping takes 3–5 business days. Express shipping delivers in 1–2 business days. Same-day delivery is available in select metro areas for orders placed before 12 PM.",
+      "related": ["Do you offer same-day delivery?", "Can I change the delivery address after placing an order?"]
+    },
+    {
+      "question": "How do I cancel my order?",
+      "answer": "You can cancel your order within 1 hour of placing it by going to 'My Orders' and clicking 'Cancel'. After that window, the order enters processing and can only be returned after delivery.",
+      "related": ["Can I modify my order after placing it?", "What is your return policy?"]
+    },
+    {
+      "question": "Do you offer warranty on products?",
+      "answer": "Yes, all TechGadget products come with a 1-year manufacturer warranty covering defects in materials and workmanship. Extended 2-year and 3-year warranty plans are available at checkout.",
+      "related": ["How do I file a warranty claim?", "What does the warranty cover?"]
+    },
+    {
+      "question": "How do I create an account?",
+      "answer": "Click 'Sign Up' at the top of our website. You can register with your email address or sign in with Google, Apple, or Facebook. Account creation takes less than 30 seconds!",
+      "related": ["What are the benefits of having an account?", "Can I checkout as a guest?"]
+    },
+    {
+      "question": "How long does a refund take?",
+      "answer": "Once we receive your returned item, refunds are processed within 3–5 business days. The refund appears on your original payment method. PayPal refunds are typically faster (1–2 days).",
+      "related": ["Can I get a refund to a different payment method?", "What is your return policy?"]
+    },
+    {
+      "question": "How do I apply a discount code?",
+      "answer": "At checkout, you'll see a 'Promo Code' field below your order summary. Enter your code and click 'Apply'. The discount will be reflected in your total immediately. Only one code can be used per order.",
+      "related": ["Where can I find discount codes?", "Why isn't my promo code working?"]
+    },
+    {
+      "question": "Is my personal information secure?",
+      "answer": "Absolutely. We use 256-bit SSL encryption, are PCI-DSS compliant, and never store your full credit card number. Your data is protected by industry-leading security standards and we never sell personal information.",
+      "related": ["What data do you collect?", "How do I delete my account?"]
+    },
+    {
+      "question": "Do you have a loyalty or rewards program?",
+      "answer": "Yes! TechGadget Rewards lets you earn 1 point per dollar spent. Accumulate 500 points to get $10 off. Plus, members get early access to sales, birthday discounts, and free shipping on orders over $50.",
+      "related": ["How do I join the rewards program?", "How do I check my rewards points?"]
+    },
+    {
+      "question": "Can I change the delivery address after placing an order?",
+      "answer": "You can update the delivery address within 1 hour of placing your order. Go to 'My Orders', click 'Edit', and update the address. Once the order is shipped, the address cannot be changed.",
+      "related": ["How do I cancel my order?", "Can I have the order held at a pickup location?"]
+    },
+    {
+      "question": "What should I do if I receive a damaged product?",
+      "answer": "We're sorry about that! Please take photos of the damage and contact us within 48 hours via live chat or email. We'll arrange a free replacement or full refund — no need to return the damaged item.",
+      "related": ["Do you offer warranty on products?", "How do I contact customer support?"]
+    },
+    {
+      "question": "How do I update my email address?",
+      "answer": "Log into your account, go to 'Settings' → 'Profile', and click 'Edit' next to your email. You'll need to verify the new email address via a confirmation link. Your old email will receive a notification of the change.",
+      "related": ["How do I reset my password?", "How do I delete my account?"]
+    },
+    {
+      "question": "Do you offer gift cards?",
+      "answer": "Yes! Digital gift cards are available in denominations of $25, $50, $100, and $200. They're delivered via email and never expire. Physical gift cards can also be purchased in-store.",
+      "related": ["How do I check my gift card balance?", "Can I use a gift card with a promo code?"]
+    },
+    {
+      "question": "What are your support hours?",
+      "answer": "Our live chat is available 24/7. Phone support is available Monday through Friday, 9 AM to 6 PM EST. Email support has a guaranteed response within 24 hours, but we usually respond within 2 hours.",
+      "related": ["How can I contact customer support?", "Do you offer weekend support?"]
+    },
+    {
+      "question": "How do I delete my account?",
+      "answer": "Go to 'Settings' → 'Account' → 'Delete Account'. You'll be asked to confirm with your password. Please note that account deletion is permanent — all order history, rewards points, and saved addresses will be removed.",
+      "related": ["Is my personal information secure?", "Can I temporarily deactivate my account instead?"]
+    }
+  ]
+}

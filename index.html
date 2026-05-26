@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="TechGadget FAQ Chatbot — Instant answers to your product questions using NLP-powered similarity matching." />
+    <title>FAQ Chatbot — TechGadget Support</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <!-- Intro Animation Overlay -->
+    <div id="intro-overlay" class="intro-overlay">
+        <div class="intro-stage">
+            <div class="stage-floor"></div>
+            
+            <!-- Robot -->
+            <div class="intro-robot" id="introRobot">
+                <div class="robot-antenna">
+                    <div class="antenna-bulb"></div>
+                </div>
+                <div class="robot-head">
+                    <div class="robot-eye left-eye"></div>
+                    <div class="robot-eye right-eye"></div>
+                    <div class="robot-mouth"></div>
+                </div>
+                <div class="robot-neck"></div>
+                <div class="robot-body">
+                    <div class="robot-chest">
+                        <div class="chest-heart"></div>
+                    </div>
+                    <div class="robot-arm arm-left"></div>
+                    <div class="robot-arm arm-right"></div>
+                </div>
+                <div class="robot-wheel"></div>
+                <div class="robot-wheel-shadow"></div>
+            </div>
+
+            <!-- Suitcase -->
+            <div class="intro-suitcase" id="introSuitcase">
+                <div class="suitcase-handle"></div>
+                <div class="suitcase-bottom">
+                    <div class="suitcase-latch latch-left"></div>
+                    <div class="suitcase-latch latch-right"></div>
+                    <div class="suitcase-corner corner-bl"></div>
+                    <div class="suitcase-corner corner-br"></div>
+                    <div class="suitcase-glow"></div>
+                </div>
+                <div class="suitcase-top">
+                    <div class="suitcase-corner corner-tl"></div>
+                    <div class="suitcase-corner corner-tr"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="chat-container init-hidden" id="chatContainer">
+        <!-- Header -->
+        <div class="chat-header">
+            <img src="logo.png" alt="ChatBot Logo" class="avatar" />
+            <div class="header-info">
+                <h1>FAQ Assistant</h1>
+                <p>Online — Powered by NLP</p>
+            </div>
+        </div>
+
+        <!-- Chat Log -->
+        <div class="chat-log" id="chatLog"></div>
+
+        <!-- Input -->
+        <div class="input-area">
+            <input type="text" id="userInput" placeholder="Type your question…" autocomplete="off" />
+            <button id="sendBtn" title="Send">➤</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
